@@ -1,0 +1,7 @@
+  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+  * [Backend](https://github.com/zhenia01/KMA-CSharp-TaskManager/wiki/Backend)
+    * [SignalR](https://github.com/zhenia01/KMA-CSharp-TaskManager/wiki/Backend/#signalr)
+    * [API](https://github.com/zhenia01/KMA-CSharp-TaskManager/wiki/Backend/#api)
+  * [Frontend](https://github.com/zhenia01/KMA-CSharp-TaskManager/wiki/Frontend)
+    * [Logging Terminal](https://github.com/zhenia01/KMA-CSharp-TaskManager/wiki/Frontend#logging-terminal)
+    * [Auth](https://github.com/zhenia01/KMA-CSharp-TaskManager/wiki/Frontend#auth)
